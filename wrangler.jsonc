@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nexus-core",
+  "main": "nexus-worker.js",
+  "compatibility_date": "2026-12-14",
+  "ai": {
+    "binding": "AI"
+  }
+}
